@@ -1,0 +1,114 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: linear-gradient(135deg, #007bff, #00c6ff);
+    color: #333;
+}
+
+header {
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    padding: 1rem;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.welcome-container {
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    margin: 5px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    background: #007bff;
+    color: white;
+    transition: background 0.3s ease;
+}
+
+.btn:hover {
+    background: #0056b3;
+}
+
+/* Mobile optimization */
+@media (max-width: 600px) {
+    .welcome-container {
+        margin: 1rem;
+        padding: 1.5rem;
+    }
+
+    .btn {
+        display: block;
+        width: 82%;
+        margin: 10px 0;
+    }
+}
+
+/* About page styling */
+.about-container {
+    max-width: 700px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: #83edf5; /* soft green background */
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.about-container h1 {
+    color: #2e7d32; /* darker green heading */
+    margin-bottom: 1rem;
+}
+
+/* Classroom page styling */
+.classroom-container {
+    max-width: 700px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: #d2e1ee; /* soft blue background */
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.classroom-container h1 {
+    color: #1565c0; /* bold blue heading */
+    margin-bottom: 1rem;
+}
+
+.site-footer {
+    background-color: #222;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}
+
+
+/* Mobile optimization */
+@media (max-width: 600px) {
+    .about-container, .classroom-container {
+        margin: 1rem;
+        padding: 1.5rem;
+    }
+}
+
+

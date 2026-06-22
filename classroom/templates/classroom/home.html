@@ -1,0 +1,15 @@
+{% extends "classroom/main.html" %}
+
+<!-- {% block body_class %}home-page{% endblock %} -->
+{% block content %}
+
+<div class="welcome-container">
+    <h1>Welcome to TeachMe!</h1>
+    <p>This is your central hub for learning and exploration.</p>
+    <div class="welcome-buttons">
+        <a href="{% url 'classroom' %}" class="btn">Enter Classroom</a>
+        <a href="{% url 'about' %}" class="btn secondary">Learn More</a>
+    </div>
+</div>
+
+{% endblock %}

@@ -1,0 +1,43 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TeachMe</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+
+<body class="{% block body_class %}{% endblock %}"> 
+
+    <header>
+        <a href="/">
+            <img src="{% static 'images/Komzylogo.png' %}" alt="TeachMe Logo" width="200" , height="100",
+             style="background-color: #f0f0f0; padding: 5px; border-radius: 4px;">
+        <a/>
+
+        
+        <h2>
+            TeachMe Platform
+        </h2>
+
+        <nav>
+            <a href="{% url 'home' %}">Home</a>
+            <a href="/classroom/">Classroom</a>
+            <a href="/about/">About</a>
+        </nav>
+
+
+    </header>
+
+</body>
+
+<main>
+    {% block content %}{% endblock %}
+</main>
+
+
+
+</html>
